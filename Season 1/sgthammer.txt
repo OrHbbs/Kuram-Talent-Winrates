@@ -1,0 +1,39 @@
+Sgt. Hammer
+Games Played: 0
+
+Talent Name              |  Winrate | Normalized Winrate | Popularity |     Raw
+_______________________________________________________________________________
+Level 1
+Ambush                   |        - |                  - |      0.00% |       0
+Advanced Artillery       |        - |                  - |      0.00% |       0
+Maelstrom Rounds         |        - |                  - |      0.00% |       0
+_______________________________________________________________________________
+Level 4
+Barricade                |        - |                  - |      0.00% |       0
+Siege Tactics            |        - |                  - |      0.00% |       0
+Regenerative Bio-Steel   |        - |                  - |      0.00% |       0
+_______________________________________________________________________________
+Level 7
+Pulse Detonation Core    |        - |                  - |      0.00% |       0
+Hover Siege Mode         |        - |                  - |      0.00% |       0
+Graduating Range         |        - |                  - |      0.00% |       0
+_______________________________________________________________________________
+Level 10
+Blunt Force Gun          |        - |                  - |      0.00% |       0
+Napalm Strike            |        - |                  - |      0.00% |       0
+_______________________________________________________________________________
+Level 13
+Tactical Mine Deployment |        - |                  - |      0.00% |       0
+Entrenched               |        - |                  - |      0.00% |       0
+Hyper-Cooling Engines    |        - |                  - |      0.00% |       0
+_______________________________________________________________________________
+Level 16
+Mechanical Know-how      |        - |                  - |      0.00% |       0
+Executioner              |        - |                  - |      0.00% |       0
+Giant Killer             |        - |                  - |      0.00% |       0
+_______________________________________________________________________________
+Level 20
+Orbital BFG              |        - |                  - |      0.00% |       0
+Advanced Lava Strike     |        - |                  - |      0.00% |       0
+Shrapnel Mines           |        - |                  - |      0.00% |       0
+Ultra Capacitors         |        - |                  - |      0.00% |       0

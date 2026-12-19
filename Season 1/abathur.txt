@@ -1,0 +1,41 @@
+Abathur
+Games Played: 0
+
+Talent Name          |  Winrate | Normalized Winrate | Popularity |     Raw
+___________________________________________________________________________
+Level 1
+Pressurized Glands   |        - |                  - |      0.00% |       0
+Envenomed Nest       |        - |                  - |      0.00% |       0
+Reinforced Carapace  |        - |                  - |      0.00% |       0
+Survival Instincts   |        - |                  - |      0.00% |       0
+___________________________________________________________________________
+Level 4
+Adrenal Overload     |        - |                  - |      0.00% |       0
+Needlespine          |        - |                  - |      0.00% |       0
+Prolific Dispersal   |        - |                  - |      0.00% |       0
+___________________________________________________________________________
+Level 7
+Vile Nest            |        - |                  - |      0.00% |       0
+Networked Carapace   |        - |                  - |      0.00% |       0
+Calldown: MULE       |        - |                  - |      0.00% |       0
+___________________________________________________________________________
+Level 10
+Ultimate Evolution   |        - |                  - |      0.00% |       0
+Evolve Monstrosity   |        - |                  - |      0.00% |       0
+___________________________________________________________________________
+Level 13
+Spatial Efficiency   |        - |                  - |      0.00% |       0
+Soma Transference    |        - |                  - |      0.00% |       0
+Bombard Strain       |        - |                  - |      0.00% |       0
+___________________________________________________________________________
+Level 16
+Envenomed Spikes     |        - |                  - |      0.00% |       0
+Adrenaline Boost     |        - |                  - |      0.00% |       0
+Volatile Mutation    |        - |                  - |      0.00% |       0
+Locust Brood         |        - |                  - |      0.00% |       0
+___________________________________________________________________________
+Level 20
+Evolutionary Link    |        - |                  - |      0.00% |       0
+Evolution Complete   |        - |                  - |      0.00% |       0
+Hivemind             |        - |                  - |      0.00% |       0
+Locust Nest          |        - |                  - |      0.00% |       0

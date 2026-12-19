@@ -1,0 +1,39 @@
+Leoric
+Games Played: 0
+
+Talent Name             |  Winrate | Normalized Winrate | Popularity |     Raw
+______________________________________________________________________________
+Level 1
+Consume Vitality        |        - |                  - |      0.00% |       0
+Fealty Unto Death       |        - |                  - |      0.00% |       0
+Ossein Renewal          |        - |                  - |      0.00% |       0
+______________________________________________________________________________
+Level 4
+Ghastly Reach           |        - |                  - |      0.00% |       0
+Paralyzing Rage         |        - |                  - |      0.00% |       0
+Kneel, Peasants!        |        - |                  - |      0.00% |       0
+______________________________________________________________________________
+Level 7
+Willing Vessel          |        - |                  - |      0.00% |       0
+Drain Momentum          |        - |                  - |      0.00% |       0
+Hopelessness            |        - |                  - |      0.00% |       0
+______________________________________________________________________________
+Level 10
+Entomb                  |        - |                  - |      0.00% |       0
+March of the Black King |        - |                  - |      0.00% |       0
+______________________________________________________________________________
+Level 13
+Unyielding Despair      |        - |                  - |      0.00% |       0
+Ominous Wraith          |        - |                  - |      0.00% |       0
+Spectral Leech          |        - |                  - |      0.00% |       0
+______________________________________________________________________________
+Level 16
+Crushing Hope           |        - |                  - |      0.00% |       0
+Royal Focus             |        - |                  - |      0.00% |       0
+Mithril Mace            |        - |                  - |      0.00% |       0
+______________________________________________________________________________
+Level 20
+Buried Alive            |        - |                  - |      0.00% |       0
+Death March             |        - |                  - |      0.00% |       0
+Burning Despair         |        - |                  - |      0.00% |       0
+Shroud of the Dead King |        - |                  - |      0.00% |       0

@@ -1,0 +1,40 @@
+Medivh
+Games Played: 0
+
+Talent Name           |  Winrate | Normalized Winrate | Popularity |     Raw
+____________________________________________________________________________
+Level 1
+Winds of Celerity     |        - |                  - |      0.00% |       0
+Raven's Intellect     |        - |                  - |      0.00% |       0
+Portal Mastery        |        - |                  - |      0.00% |       0
+____________________________________________________________________________
+Level 4
+Mage Armor            |        - |                  - |      0.00% |       0
+Raven Familiar        |        - |                  - |      0.00% |       0
+Dust of Appearance    |        - |                  - |      0.00% |       0
+____________________________________________________________________________
+Level 7
+Mystic Assault        |        - |                  - |      0.00% |       0
+Arcane Explosion      |        - |                  - |      0.00% |       0
+Force of Magic        |        - |                  - |      0.00% |       0
+____________________________________________________________________________
+Level 10
+Poly Bomb             |        - |                  - |      0.00% |       0
+Ley Line Seal         |        - |                  - |      0.00% |       0
+____________________________________________________________________________
+Level 13
+Circle of Protection  |        - |                  - |      0.00% |       0
+Enduring Will         |        - |                  - |      0.00% |       0
+Reabsorption          |        - |                  - |      0.00% |       0
+____________________________________________________________________________
+Level 16
+Arcane Charge         |        - |                  - |      0.00% |       0
+Temporal Flux         |        - |                  - |      0.00% |       0
+Stable Portal         |        - |                  - |      0.00% |       0
+____________________________________________________________________________
+Level 20
+Glyph Of Poly Bomb    |        - |                  - |      0.00% |       0
+Medivh Cheats!        |        - |                  - |      0.00% |       0
+Guardian of Tirisfal  |        - |                  - |      0.00% |       0
+Arcane Brilliance     |        - |                  - |      0.00% |       0
+Dust of Disappearance |        - |                  - |      0.00% |       0

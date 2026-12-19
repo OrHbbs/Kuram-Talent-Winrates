@@ -1,0 +1,42 @@
+LostVikings
+Games Played: 0
+
+Talent Name            |  Winrate | Normalized Winrate | Popularity |     Raw
+_____________________________________________________________________________
+Level 1
+Olaf the Stout         |        - |                  - |      0.00% |       0
+Spy Games              |        - |                  - |      0.00% |       0
+Explosive Attacks      |        - |                  - |      0.00% |       0
+Viking Bribery         |        - |                  - |      0.00% |       0
+_____________________________________________________________________________
+Level 4
+Pain Don't Hurt        |        - |                  - |      0.00% |       0
+Erik the Swift         |        - |                  - |      0.00% |       0
+It's a Sabotage!       |        - |                  - |      0.00% |       0
+Mercenary Lord         |        - |                  - |      0.00% |       0
+_____________________________________________________________________________
+Level 7
+Baleog the Fierce      |        - |                  - |      0.00% |       0
+Spin To Win!           |        - |                  - |      0.00% |       0
+Norse Force!           |        - |                  - |      0.00% |       0
+_____________________________________________________________________________
+Level 10
+Longboat Raid!         |        - |                  - |      0.00% |       0
+Play Again!            |        - |                  - |      0.00% |       0
+_____________________________________________________________________________
+Level 13
+Hunka' Burning Olaf    |        - |                  - |      0.00% |       0
+Jump!                  |        - |                  - |      0.00% |       0
+Nordic Attack Squad    |        - |                  - |      0.00% |       0
+_____________________________________________________________________________
+Level 16
+Large and In Charge    |        - |                  - |      0.00% |       0
+Impatience Is a Virtue |        - |                  - |      0.00% |       0
+64 KB Marathon         |        - |                  - |      0.00% |       0
+Executioner            |        - |                  - |      0.00% |       0
+_____________________________________________________________________________
+Level 20
+Ragnarok 'n' Roll!     |        - |                  - |      0.00% |       0
+Checkpoint Reached     |        - |                  - |      0.00% |       0
+The Sequel!            |        - |                  - |      0.00% |       0
+Fury of the Storm      |        - |                  - |      0.00% |       0
