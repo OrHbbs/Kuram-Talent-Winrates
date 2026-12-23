@@ -1,40 +1,40 @@
 Imperius
-Games Played: 12
+Games Played: 15
 
 Talent Name          |  Winrate | Normalized Winrate | Popularity |     Raw
 ___________________________________________________________________________
 Level 1
-Impaling Light       |   55.56% |             55.56% |     75.00% |       9
-Consuming Flame      |  100.00% |            100.00% |      8.33% |       1
-Burn the Impure      |   50.00% |             50.00% |     16.67% |       2
+Impaling Light       |   63.64% |             63.64% |     73.33% |      11
+Consuming Flame      |   50.00% |             50.00% |     13.33% |       2
+Burn the Impure      |   50.00% |             50.00% |     13.33% |       2
 ___________________________________________________________________________
 Level 4
-Sovereign Armor      |   40.00% |             40.00% |     41.67% |       5
+Sovereign Armor      |   50.00% |             50.00% |     40.00% |       6
 Battle Hunger        |        - |                  - |      0.00% |       0
-Press Forward        |   71.43% |             71.43% |     58.33% |       7
+Press Forward        |   66.67% |             66.67% |     60.00% |       9
 ___________________________________________________________________________
 Level 7
-Flash of Anger       |   54.55% |             54.55% |     91.67% |      11
-Blaze of Glory       |        - |                  - |      0.00% |       0
-Holy Fervor          |  100.00% |            100.00% |      8.33% |       1
+Flash of Anger       |   61.54% |             61.54% |     86.67% |      13
+Blaze of Glory       |    0.00% |              0.00% |      6.67% |       1
+Holy Fervor          |  100.00% |            100.00% |      6.67% |       1
 ___________________________________________________________________________
 Level 10
-Angelic Armaments    |  100.00% |            100.00% |     25.00% |       3
-Wrath of the Angiris |   44.44% |             44.44% |     75.00% |       9
+Angelic Armaments    |   75.00% |             75.00% |     26.67% |       4
+Wrath of the Angiris |   54.55% |             54.55% |     73.33% |      11
 ___________________________________________________________________________
 Level 13
-Pathetic Mortals     |   62.50% |             62.50% |     66.67% |       8
-Divine Rage          |   33.33% |             33.33% |     25.00% |       3
-Heat of Battle       |  100.00% |            100.00% |      8.33% |       1
+Pathetic Mortals     |   66.67% |             66.67% |     60.00% |       9
+Divine Rage          |   33.33% |             33.33% |     20.00% |       3
+Heat of Battle       |   66.67% |             66.67% |     20.00% |       3
 ___________________________________________________________________________
 Level 16
-Celestial Swiftness  |   66.67% |             66.67% |     50.00% |       6
-Melting Touch        |        - |                  - |      0.00% |       0
-Valorous Pursuit     |   50.00% |             40.00% |     50.00% |       6
+Celestial Swiftness  |   71.43% |             71.43% |     46.67% |       7
+Melting Touch        |  100.00% |            100.00% |      6.67% |       1
+Valorous Pursuit     |   42.86% |             33.33% |     46.67% |       7
 ___________________________________________________________________________
 Level 20
 Heavenly Host        |        - |                  - |      0.00% |       0
-Unrelenting Descent  |    0.00% |              0.00% |     16.67% |       2
+Unrelenting Descent  |   33.33% |             33.33% |     20.00% |       3
 Molten Wrath         |        - |                  - |      0.00% |       0
-Brand of Solarion    |   66.67% |             60.00% |     50.00% |       6
-Impervious           |   66.67% |              0.00% |     25.00% |       3
+Brand of Solarion    |   66.67% |             60.00% |     40.00% |       6
+Impervious           |   75.00% |             50.00% |     26.67% |       4

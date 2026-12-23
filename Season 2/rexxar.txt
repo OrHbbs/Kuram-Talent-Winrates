@@ -1,40 +1,40 @@
 Rexxar
-Games Played: 4
+Games Played: 7
 
 Talent Name          |  Winrate | Normalized Winrate | Popularity |     Raw
 ___________________________________________________________________________
 Level 1
-Bird of Prey         |    0.00% |              0.00% |     25.00% |       1
-Easy Prey            |    0.00% |              0.00% |     25.00% |       1
-Flare                |   50.00% |             50.00% |     50.00% |       2
+Bird of Prey         |   50.00% |             50.00% |     28.57% |       2
+Easy Prey            |    0.00% |              0.00% |     14.29% |       1
+Flare                |   75.00% |             75.00% |     57.14% |       4
 ___________________________________________________________________________
 Level 4
 Hungry Bear          |        - |                  - |      0.00% |       0
-Hunter-Gatherer      |   33.33% |             33.33% |     75.00% |       3
-Grizzled Fortitude   |        - |                  - |      0.00% |       0
-Animal Husbandry     |    0.00% |              0.00% |     25.00% |       1
+Hunter-Gatherer      |   50.00% |             50.00% |     57.14% |       4
+Grizzled Fortitude   |  100.00% |            100.00% |     28.57% |       2
+Animal Husbandry     |    0.00% |              0.00% |     14.29% |       1
 ___________________________________________________________________________
 Level 7
-Crippling Talons     |   50.00% |             50.00% |     50.00% |       2
-Taking Flight        |    0.00% |              0.00% |     25.00% |       1
-Aspect of the Beast  |    0.00% |              0.00% |     25.00% |       1
+Crippling Talons     |   66.67% |             66.67% |     42.86% |       3
+Taking Flight        |   50.00% |             50.00% |     28.57% |       2
+Aspect of the Beast  |   50.00% |             50.00% |     28.57% |       2
 ___________________________________________________________________________
 Level 10
 Bestial Wrath        |        - |                  - |      0.00% |       0
-Unleash the Boars    |   25.00% |             25.00% |    100.00% |       4
+Unleash the Boars    |   57.14% |             57.14% |    100.00% |       7
 ___________________________________________________________________________
 Level 13
-Aspect of the Hawk   |   25.00% |             25.00% |    100.00% |       4
-Dire Beast           |        - |                  - |      0.00% |       0
+Aspect of the Hawk   |   50.00% |             50.00% |     85.71% |       6
+Dire Beast           |  100.00% |            100.00% |     14.29% |       1
 Wildfire Bear        |        - |                  - |      0.00% |       0
 ___________________________________________________________________________
 Level 16
-Thrill of the Hunt   |    0.00% |              0.00% |     25.00% |       1
-Primal Intimidation  |    0.00% |              0.00% |     25.00% |       1
-Feign Death          |   50.00% |             50.00% |     50.00% |       2
+Thrill of the Hunt   |   50.00% |             50.00% |     28.57% |       2
+Primal Intimidation  |   50.00% |             50.00% |     28.57% |       2
+Feign Death          |   66.67% |             66.67% |     42.86% |       3
 ___________________________________________________________________________
 Level 20
 Spirit Bond          |        - |                  - |      0.00% |       0
-Kill Command         |   25.00% |             25.00% |    100.00% |       4
+Kill Command         |   57.14% |             50.00% |    100.00% |       7
 Frenzy of Kalimdor   |        - |                  - |      0.00% |       0
 Hardened Skin        |        - |                  - |      0.00% |       0

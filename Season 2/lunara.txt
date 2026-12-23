@@ -1,42 +1,42 @@
 Lunara
-Games Played: 20
+Games Played: 23
 
 Talent Name               |  Winrate | Normalized Winrate | Popularity |     Raw
 ________________________________________________________________________________
 Level 1
-Sentinel Wisp             |   44.44% |             44.44% |     45.00% |       9
-Natural Perspective       |   28.57% |             28.57% |     35.00% |       7
-Hippity Hop               |   50.00% |             50.00% |     20.00% |       4
+Sentinel Wisp             |   50.00% |             50.00% |     52.17% |      12
+Natural Perspective       |   28.57% |             28.57% |     30.43% |       7
+Hippity Hop               |   50.00% |             50.00% |     17.39% |       4
 ________________________________________________________________________________
 Level 4
-Blossom Swell             |   50.00% |             50.00% |     70.00% |      14
+Blossom Swell             |   52.94% |             52.94% |     73.91% |      17
 Nature's Culling          |        - |                  - |      0.00% |       0
-Siphoning Toxin           |   16.67% |             16.67% |     30.00% |       6
+Siphoning Toxin           |   16.67% |             16.67% |     26.09% |       6
 ________________________________________________________________________________
 Level 7
-Splintered Spear          |   50.00% |             50.00% |     30.00% |       6
-Choking Pollen            |   30.00% |             30.00% |     50.00% |      10
-Wild Vigor                |   50.00% |             50.00% |     20.00% |       4
+Splintered Spear          |   57.14% |             57.14% |     30.43% |       7
+Choking Pollen            |   33.33% |             33.33% |     52.17% |      12
+Wild Vigor                |   50.00% |             50.00% |     17.39% |       4
 ________________________________________________________________________________
 Level 10
-Thornwood Vine            |   40.00% |             40.00% |     50.00% |      10
-Leaping Strike            |   40.00% |             40.00% |     50.00% |      10
+Thornwood Vine            |   46.15% |             46.15% |     56.52% |      13
+Leaping Strike            |   40.00% |             40.00% |     43.48% |      10
 ________________________________________________________________________________
 Level 13
-Endless Spores            |   33.33% |             33.33% |     15.00% |       3
-Let Them Wither           |   40.00% |             40.00% |     25.00% |       5
-Greater Spell Shield      |   42.86% |             42.86% |     35.00% |       7
-Abolish Magic             |   40.00% |             40.00% |     25.00% |       5
+Endless Spores            |   50.00% |             50.00% |     17.39% |       4
+Let Them Wither           |   40.00% |             40.00% |     21.74% |       5
+Greater Spell Shield      |   37.50% |             37.50% |     34.78% |       8
+Abolish Magic             |   50.00% |             50.00% |     26.09% |       6
 ________________________________________________________________________________
 Level 16
-Accelerated Contamination |   33.33% |             33.33% |     30.00% |       6
-Star Wood Spear           |  100.00% |            100.00% |     10.00% |       2
-Invigorating Spores       |   50.00% |             50.00% |     20.00% |       4
-Unfair Advantage          |   50.00% |             50.00% |     20.00% |       4
+Accelerated Contamination |   44.44% |             37.50% |     39.13% |       9
+Star Wood Spear           |  100.00% |            100.00% |      8.70% |       2
+Invigorating Spores       |   50.00% |             50.00% |     17.39% |       4
+Unfair Advantage          |   50.00% |             50.00% |     17.39% |       4
 ________________________________________________________________________________
 Level 20
-For the Wildlands         |   66.67% |             50.00% |     15.00% |       3
-Boundless Stride          |    0.00% |              0.00% |      5.00% |       1
-Forest's Wrath            |   50.00% |             50.00% |     10.00% |       2
-Intensifying Toxin        |   80.00% |             66.67% |     25.00% |       5
-Galloping Gait            |   50.00% |             50.00% |     10.00% |       2
+For the Wildlands         |   50.00% |             33.33% |     17.39% |       4
+Boundless Stride          |    0.00% |              0.00% |      4.35% |       1
+Forest's Wrath            |   50.00% |             50.00% |      8.70% |       2
+Intensifying Toxin        |   80.00% |             66.67% |     21.74% |       5
+Galloping Gait            |   50.00% |             50.00% |      8.70% |       2

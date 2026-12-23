@@ -1,39 +1,39 @@
 Tychus
-Games Played: 20
+Games Played: 26
 
 Talent Name            |  Winrate | Normalized Winrate | Popularity |     Raw
 _____________________________________________________________________________
 Level 1
-Quarterback            |   35.29% |             35.29% |     85.00% |      17
+Quarterback            |   50.00% |             50.00% |     84.62% |      22
 Dash                   |        - |                  - |      0.00% |       0
-Press the Advantage    |   33.33% |             33.33% |     15.00% |       3
+Press the Advantage    |   50.00% |             50.00% |     15.38% |       4
 _____________________________________________________________________________
 Level 4
-In the Rhythm          |   25.00% |             25.00% |     20.00% |       4
-The Bigger They Are... |   50.00% |             50.00% |     10.00% |       2
-Master Assassin        |   35.71% |             35.71% |     70.00% |      14
+In the Rhythm          |   50.00% |             50.00% |     23.08% |       6
+The Bigger They Are... |   66.67% |             66.67% |     11.54% |       3
+Master Assassin        |   47.06% |             47.06% |     65.38% |      17
 _____________________________________________________________________________
 Level 7
-Melting Point          |   30.77% |             30.77% |     65.00% |      13
+Melting Point          |   47.06% |             47.06% |     65.38% |      17
 Combat Tactician       |        - |                  - |      0.00% |       0
-Relentless Soldier     |   42.86% |             42.86% |     35.00% |       7
+Relentless Soldier     |   55.56% |             55.56% |     34.62% |       9
 _____________________________________________________________________________
 Level 10
-Commandeer Odin        |   35.00% |             35.00% |    100.00% |      20
+Commandeer Odin        |   50.00% |             50.00% |    100.00% |      26
 Drakken Laser Drill    |        - |                  - |      0.00% |       0
 _____________________________________________________________________________
 Level 13
-Spray 'n' Pray         |   30.77% |             30.77% |     65.00% |      13
-That's the Stuff!      |        - |                  - |      0.00% |       0
-Neosteel Coating       |   42.86% |             42.86% |     35.00% |       7
+Spray 'n' Pray         |   43.75% |             43.75% |     61.54% |      16
+That's the Stuff!      |  100.00% |            100.00% |      3.85% |       1
+Neosteel Coating       |   55.56% |             55.56% |     34.62% |       9
 _____________________________________________________________________________
 Level 16
-Armor Piercing Rounds  |   27.27% |             27.27% |     55.00% |      11
-Titan Grenade          |   60.00% |             50.00% |     25.00% |       5
-Sizzlin' Attacks       |   25.00% |             25.00% |     20.00% |       4
+Armor Piercing Rounds  |   42.86% |             42.86% |     53.85% |      14
+Titan Grenade          |   71.43% |             66.67% |     26.92% |       7
+Sizzlin' Attacks       |   40.00% |             40.00% |     19.23% |       5
 _____________________________________________________________________________
 Level 20
-Big Red Button         |   66.67% |             60.00% |     30.00% |       6
+Big Red Button         |   80.00% |             75.00% |     38.46% |      10
 Focusing Diodes        |        - |                  - |      0.00% |       0
-Can Do This All Day    |   40.00% |             40.00% |     25.00% |       5
-Bob and Weave          |    0.00% |              0.00% |     15.00% |       3
+Can Do This All Day    |   50.00% |             40.00% |     23.08% |       6
+Bob and Weave          |   25.00% |              0.00% |     15.38% |       4

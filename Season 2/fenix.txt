@@ -1,40 +1,40 @@
 Fenix
-Games Played: 5
+Games Played: 7
 
 Talent Name           |  Winrate | Normalized Winrate | Popularity |     Raw
 ____________________________________________________________________________
 Level 1
-Advanced Targeting    |    0.00% |              0.00% |     40.00% |       2
-Arsenal Synergy       |   50.00% |             50.00% |     40.00% |       2
-Mobile Offense        |    0.00% |              0.00% |     20.00% |       1
+Advanced Targeting    |    0.00% |              0.00% |     28.57% |       2
+Arsenal Synergy       |   50.00% |             50.00% |     28.57% |       2
+Mobile Offense        |   33.33% |             33.33% |     42.86% |       3
 ____________________________________________________________________________
 Level 4
-Target Acquired       |    0.00% |              0.00% |     60.00% |       3
-Inhibiting Energy     |  100.00% |            100.00% |     20.00% |       1
-Emergency Protocol    |    0.00% |              0.00% |     20.00% |       1
+Target Acquired       |    0.00% |              0.00% |     42.86% |       3
+Inhibiting Energy     |  100.00% |            100.00% |     14.29% |       1
+Emergency Protocol    |   33.33% |             33.33% |     42.86% |       3
 ____________________________________________________________________________
 Level 7
-Combat Advantage      |    0.00% |              0.00% |     20.00% |       1
-Warp Warfare          |    0.00% |              0.00% |     40.00% |       2
-Divert Power: Weapons |   50.00% |             50.00% |     40.00% |       2
+Combat Advantage      |    0.00% |              0.00% |     14.29% |       1
+Warp Warfare          |    0.00% |              0.00% |     42.86% |       3
+Divert Power: Weapons |   66.67% |             66.67% |     42.86% |       3
 ____________________________________________________________________________
 Level 10
-Purification Salvo    |   25.00% |             25.00% |     80.00% |       4
-Planet Cracker        |    0.00% |              0.00% |     20.00% |       1
+Purification Salvo    |   20.00% |             20.00% |     71.43% |       5
+Planet Cracker        |   50.00% |             50.00% |     28.57% |       2
 ____________________________________________________________________________
 Level 13
-Adanium Shell         |    0.00% |              0.00% |     40.00% |       2
-Dampening Field       |  100.00% |            100.00% |     20.00% |       1
-Rapid Recharge        |    0.00% |              0.00% |     40.00% |       2
-Auxiliary Shields     |        - |                  - |      0.00% |       0
+Adanium Shell         |    0.00% |              0.00% |     28.57% |       2
+Dampening Field       |  100.00% |            100.00% |     14.29% |       1
+Rapid Recharge        |    0.00% |              0.00% |     42.86% |       3
+Auxiliary Shields     |  100.00% |            100.00% |     14.29% |       1
 ____________________________________________________________________________
 Level 16
-Offensive Cadence     |   33.33% |             33.33% |     60.00% |       3
-Photonic Weaponry     |    0.00% |              0.00% |     20.00% |       1
-Arsenal Overcharge    |    0.00% |              0.00% |     20.00% |       1
+Offensive Cadence     |   25.00% |             25.00% |     57.14% |       4
+Photonic Weaponry     |   50.00% |              0.00% |     28.57% |       2
+Arsenal Overcharge    |    0.00% |              0.00% |     14.29% |       1
 ____________________________________________________________________________
 Level 20
 Armageddon Beam       |        - |                  - |      0.00% |       0
-Secondary Fire        |    0.00% |              0.00% |     20.00% |       1
-Singularity Charge    |   50.00% |             50.00% |     40.00% |       2
-Unconquered Spirit    |    0.00% |              0.00% |     20.00% |       1
+Secondary Fire        |    0.00% |              0.00% |     14.29% |       1
+Singularity Charge    |   33.33% |             33.33% |     42.86% |       3
+Unconquered Spirit    |    0.00% |              0.00% |     14.29% |       1

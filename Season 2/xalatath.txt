@@ -1,40 +1,40 @@
 Xalatath
-Games Played: 26
+Games Played: 30
 
 Talent Name             |  Winrate | Normalized Winrate | Popularity |     Raw
 ______________________________________________________________________________
 Level 1
-Void Adept              |   35.71% |             35.71% |     53.85% |      14
-Anchored Core           |   63.64% |             63.64% |     42.31% |      11
-Cloak of Shadows        |    0.00% |              0.00% |      3.85% |       1
+Void Adept              |   33.33% |             33.33% |     50.00% |      15
+Anchored Core           |   64.29% |             64.29% |     46.67% |      14
+Cloak of Shadows        |    0.00% |              0.00% |      3.33% |       1
 ______________________________________________________________________________
 Level 4
-Cold Feet               |   30.77% |             30.77% |     50.00% |      13
-Dark Barrier            |   63.64% |             63.64% |     42.31% |      11
-Void Acolyte            |   50.00% |             50.00% |      7.69% |       2
+Cold Feet               |   28.57% |             28.57% |     46.67% |      14
+Dark Barrier            |   64.29% |             64.29% |     46.67% |      14
+Void Acolyte            |   50.00% |             50.00% |      6.67% |       2
 ______________________________________________________________________________
 Level 7
-Toxic Mark              |   42.86% |             42.86% |     80.77% |      21
-Silence of the Lamb     |  100.00% |            100.00% |      3.85% |       1
-Void Summoner           |   50.00% |             50.00% |     15.38% |       4
+Toxic Mark              |   45.83% |             45.83% |     80.00% |      24
+Silence of the Lamb     |  100.00% |            100.00% |      3.33% |       1
+Void Summoner           |   40.00% |             40.00% |     16.67% |       5
 ______________________________________________________________________________
 Level 10
-Void Eruption           |   45.45% |             45.45% |     84.62% |      22
-Void Convergence        |   50.00% |             50.00% |     15.38% |       4
+Void Eruption           |   46.15% |             46.15% |     86.67% |      26
+Void Convergence        |   50.00% |             50.00% |     13.33% |       4
 ______________________________________________________________________________
 Level 13
-Pull of the Dark Heart  |   75.00% |             75.00% |     15.38% |       4
-Dark Heart's Protection |   33.33% |             33.33% |     46.15% |      12
-Crushing Cascade        |   50.00% |             50.00% |     38.46% |      10
+Pull of the Dark Heart  |   75.00% |             75.00% |     13.33% |       4
+Dark Heart's Protection |   37.50% |             37.50% |     53.33% |      16
+Crushing Cascade        |   50.00% |             50.00% |     33.33% |      10
 ______________________________________________________________________________
 Level 16
-Marked Resilience       |   50.00% |             50.00% |      7.69% |       2
+Marked Resilience       |   50.00% |             50.00% |      6.67% |       2
 Relentless Whispers     |        - |                  - |      0.00% |       0
-Fractured Reality       |   52.38% |             47.37% |     80.77% |      21
+Fractured Reality       |   54.17% |             47.62% |     80.00% |      24
 ______________________________________________________________________________
 Level 20
-Harbinger's Consumption |   57.14% |             50.00% |     53.85% |      14
-Rift Invasion           |   50.00% |             50.00% |     15.38% |       4
-Dueling Orbs            |        - |                  - |      0.00% |       0
+Harbinger's Consumption |   60.00% |             53.85% |     50.00% |      15
+Rift Invasion           |   50.00% |             50.00% |     13.33% |       4
+Dueling Orbs            |    0.00% |              0.00% |      3.33% |       1
 Unstable Core           |        - |                  - |      0.00% |       0
 Paradox Loop            |        - |                  - |      0.00% |       0

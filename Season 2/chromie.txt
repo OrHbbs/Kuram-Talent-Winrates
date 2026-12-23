@@ -1,39 +1,39 @@
 Chromie
-Games Played: 12
+Games Played: 15
 
 Talent Name               |  Winrate | Normalized Winrate | Popularity |     Raw
 ________________________________________________________________________________
 Level 1
-Once Again the First Time |   60.00% |             60.00% |     41.67% |       5
-Deep Breathing            |   33.33% |             33.33% |     50.00% |       6
-Timewalker's Pursuit      |    0.00% |              0.00% |      8.33% |       1
+Once Again the First Time |   50.00% |             50.00% |     40.00% |       6
+Deep Breathing            |   50.00% |             50.00% |     53.33% |       8
+Timewalker's Pursuit      |    0.00% |              0.00% |      6.67% |       1
 ________________________________________________________________________________
 Level 4
-Chronic Conditions        |    0.00% |              0.00% |     16.67% |       2
-Time Troubles             |   66.67% |             66.67% |     25.00% |       3
-Andorhal Anomaly          |   42.86% |             42.86% |     58.33% |       7
+Chronic Conditions        |    0.00% |              0.00% |     13.33% |       2
+Time Troubles             |   66.67% |             66.67% |     40.00% |       6
+Andorhal Anomaly          |   42.86% |             42.86% |     46.67% |       7
 ________________________________________________________________________________
 Level 7
-Bronze Talons             |   75.00% |             75.00% |     33.33% |       4
-Mobius Loop               |   33.33% |             33.33% |     50.00% |       6
-A Proper Greeting         |    0.00% |              0.00% |     16.67% |       2
+Bronze Talons             |   75.00% |             75.00% |     26.67% |       4
+Mobius Loop               |   50.00% |             50.00% |     53.33% |       8
+A Proper Greeting         |    0.00% |              0.00% |     20.00% |       3
 ________________________________________________________________________________
 Level 10
 Slowing Sands             |        - |                  - |      0.00% |       0
-Temporal Loop             |   41.67% |             41.67% |    100.00% |      12
+Temporal Loop             |   46.67% |             46.67% |    100.00% |      15
 ________________________________________________________________________________
 Level 13
-Gnome Speed Ahead!        |        - |                  - |      0.00% |       0
-Here and There            |    0.00% |              0.00% |      8.33% |       1
-Time Out                  |   45.45% |             45.45% |     91.67% |      11
+Gnome Speed Ahead!        |    0.00% |              0.00% |      6.67% |       1
+Here and There            |   50.00% |             50.00% |     13.33% |       2
+Time Out                  |   50.00% |             50.00% |     80.00% |      12
 ________________________________________________________________________________
 Level 16
-Shifting Sands            |   66.67% |             66.67% |     25.00% |       3
-Fast Forward              |   40.00% |             25.00% |     41.67% |       5
-Quantum Overdrive         |   33.33% |             33.33% |     25.00% |       3
+Shifting Sands            |   66.67% |             66.67% |     20.00% |       3
+Fast Forward              |   33.33% |             20.00% |     40.00% |       6
+Quantum Overdrive         |   60.00% |             60.00% |     33.33% |       5
 ________________________________________________________________________________
 Level 20
 Unravelling               |        - |                  - |      0.00% |       0
-Stuck in a Loop           |   75.00% |             75.00% |     33.33% |       4
-Piercing Sands            |   40.00% |             25.00% |     41.67% |       5
+Stuck in a Loop           |   83.33% |             80.00% |     40.00% |       6
+Piercing Sands            |   33.33% |             25.00% |     40.00% |       6
 Blessing of the Bronze    |        - |                  - |      0.00% |       0

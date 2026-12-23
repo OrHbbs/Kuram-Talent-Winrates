@@ -1,40 +1,40 @@
 Chen
-Games Played: 20
+Games Played: 25
 
 Talent Name              |  Winrate | Normalized Winrate | Popularity |     Raw
 _______________________________________________________________________________
 Level 1
-Accumulating Flame       |   61.11% |             61.11% |     90.00% |      18
-Freshest Ingredients     |  100.00% |            100.00% |     10.00% |       2
+Accumulating Flame       |   56.52% |             56.52% |     92.00% |      23
+Freshest Ingredients     |  100.00% |            100.00% |      8.00% |       2
 Stormstout Secret Recipe |        - |                  - |      0.00% |       0
 _______________________________________________________________________________
 Level 4
-Deadly Strike            |   66.67% |             66.67% |     15.00% |       3
-Eye of the Tiger         |   33.33% |             33.33% |     15.00% |       3
-Withering Flames         |   71.43% |             71.43% |     70.00% |      14
+Deadly Strike            |   66.67% |             66.67% |     12.00% |       3
+Eye of the Tiger         |   33.33% |             33.33% |     12.00% |       3
+Withering Flames         |   63.16% |             63.16% |     76.00% |      19
 _______________________________________________________________________________
 Level 7
-Gift of the Ox           |   63.64% |             63.64% |     55.00% |      11
-Brewmaster's Balance     |   50.00% |             50.00% |     10.00% |       2
-Elusive Brawler          |   71.43% |             71.43% |     35.00% |       7
+Gift of the Ox           |   66.67% |             66.67% |     48.00% |      12
+Brewmaster's Balance     |   40.00% |             40.00% |     20.00% |       5
+Elusive Brawler          |   62.50% |             62.50% |     32.00% |       8
 _______________________________________________________________________________
 Level 10
-Wandering Keg            |   61.11% |             61.11% |     90.00% |      18
-Storm, Earth, Fire       |  100.00% |            100.00% |     10.00% |       2
+Wandering Keg            |   56.52% |             56.52% |     92.00% |      23
+Storm, Earth, Fire       |  100.00% |            100.00% |      8.00% |       2
 _______________________________________________________________________________
 Level 13
-Pressure Point           |  100.00% |            100.00% |      5.00% |       1
-A Touch of Honey         |  100.00% |            100.00% |     15.00% |       3
+Pressure Point           |  100.00% |            100.00% |      4.00% |       1
+A Touch of Honey         |   75.00% |             75.00% |     16.00% |       4
 Ring of Fire             |        - |                  - |      0.00% |       0
-Enough to Share          |   56.25% |             56.25% |     80.00% |      16
+Enough to Share          |   55.00% |             55.00% |     80.00% |      20
 _______________________________________________________________________________
 Level 16
-Flying Leap              |   50.00% |             45.45% |     60.00% |      12
-Celerity                 |   87.50% |             87.50% |     40.00% |       8
+Flying Leap              |   43.75% |             40.00% |     64.00% |      16
+Celerity                 |   88.89% |             87.50% |     36.00% |       9
 Combo Strikes            |        - |                  - |      0.00% |       0
 _______________________________________________________________________________
 Level 20
-Untapped Potential       |  100.00% |            100.00% |     25.00% |       5
-Elemental Conduit        |  100.00% |            100.00% |      5.00% |       1
-Purifying Brew           |   60.00% |             42.86% |     50.00% |      10
-Energizing Brew          |        - |                  - |      0.00% |       0
+Untapped Potential       |   71.43% |             71.43% |     28.00% |       7
+Elemental Conduit        |  100.00% |            100.00% |      4.00% |       1
+Purifying Brew           |   54.55% |             37.50% |     44.00% |      11
+Energizing Brew          |  100.00% |              0.00% |      4.00% |       1
